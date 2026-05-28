@@ -1,0 +1,6 @@
+{
+  "name": "ShieldLink Phishing Detector",
+  "description": "An interactive, cybersecurity-themed dashboard for scanning, auditing, and analyzing potentially malicious or suspicious URLs using heuristic checkers and server-side Gemini intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
